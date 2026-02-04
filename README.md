@@ -2,7 +2,7 @@
 
 I'm a computer engineering student at the Eskisehir Technical University(ESTÜ), passionate about AI with LLM's, Machine Learning, Deep Learning and Computer Vision
 
-# Collaborative Projects
+# Projects
 - **[OCRTA] - https://github.com/tunahancoban/gamejam** (Game Developer)
 - **[Restricted Zone Intrusion] - https://github.com/rabia-usl/Restricted-Zone-Instrusion** (ML Developer)
 - **[Gun Detection] - https://github.com/rabia-usl/Gun-Detection** (ML Developer)
