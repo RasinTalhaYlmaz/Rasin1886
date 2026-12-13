@@ -1,6 +1,6 @@
 # Hi, I'm Rasin Talha Yılmaz!
 
-I'm a computer engineering student at the Eskisehir Technical University(ESTÜ), passionate about AI with LLM's, Machine Learning, Deep Learning and Computer Vision
+I'm a computer engineering student at the Eskisehir Technical University(ESTÜ), passionate about AI with LLM's, Machine Learning, Deep Learning and Computer Networks
 
 # Projects
 - **[OCRTA] - https://github.com/tunahancoban/gamejam** (Game Developer)
