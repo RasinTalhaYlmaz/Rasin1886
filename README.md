@@ -1,8 +1,7 @@
 # Hi, I'm Rasin Talha Yılmaz
 
-I'm passionate about AI and learning through real-world projects, from game development to machine learning.
+I'm a **Computer Engineering student** at Eskişehir Technical University (ESTÜ) with a passion for AI and learning through real-world projects, from game development to machine learning. I have hands-on experience in training and tuning deep learning models, designing databases and backends, and developing games.
 
-**Computer Engineering Student** at Eskişehir Technical University (ESTÜ)
 **Focus:** AI with LLMs, Machine Learning, Deep Learning, Computer Vision, Computer Networks
 
 ## Featured Projects
