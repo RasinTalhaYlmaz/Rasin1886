@@ -1,24 +1,24 @@
 # Hi, I'm Rasin Talha Yılmaz
 
-**Computer Engineering Student** at Eskişehir Technical University (ESTÜ)
-
-**Focus:** AI with LLMs, Machine Learning, Deep Learning, Computer Vision, Computer Networks
-
-## About
-
 I'm passionate about AI and learning through real-world projects, from game development to machine learning.
+
+**Computer Engineering Student** at Eskişehir Technical University (ESTÜ)
+**Focus:** AI with LLMs, Machine Learning, Deep Learning, Computer Vision, Computer Networks
 
 ## Featured Projects
 
 ### Disaster Coordination & Crisis Management System
 Disaster coordination system with spatial data analysis, a desktop interface for administrators and a mobile app for field teams.
+- Designed and built the database layer (PostgreSQL + PostGIS) and worked on the backend
 - **Tech:** PostgreSQL, PostGIS, C# (WinForms), Kotlin (Android)
-- Role: <!-- rolünü yaz --> · [Repo](https://github.com/rabia-usl/CrisisManagement)
+- Role: Backend Developer · [Repo](https://github.com/rabia-usl/CrisisManagement)
 
-### Adversarial Attacks
-<!-- 1 cümle: hangi model/veri seti, hangi saldırı yöntemleri (FGSM, PGD vb.) -->
-- **Tech:** Python, Jupyter Notebook
-- Role: <!-- rolünü yaz --> · [Repo](https://github.com/rabia-usl/Adversarial-Attacks)
+### Adversarial Attacks on CNNs
+Deep Learning course project analyzing CNN robustness on CIFAR-10. Two CNNs (~76% and ~83% accuracy) were attacked with FGSM, PGD and Carlini & Wagner, then defended with adversarial training, Gaussian blur and feature squeezing. Also covers black-box transferability, per-class vulnerability and Grad-CAM analysis.
+- Trained the models and ran the experiments, tuning hyperparameters to find the best results
+- Key finding: PGD adversarial training gave the strongest robustness, at a clean-accuracy cost
+- **Tech:** Python, PyTorch, torchattacks, Jupyter Notebook
+- Role: ML Developer · [Repo](https://github.com/rabia-usl/Adversarial-Attacks)
 
 ### OCRTA
 Game developed with a team at Turkic Game Jam (April 2025) using Unity.
@@ -33,20 +33,25 @@ Python-based object detection project (in progress).
 Python project for security zone intrusion detection (in progress).
 - Role: ML Developer · [Repo](https://github.com/rabia-usl/Restricted-Zone-Instrusion)
 
-### CATAN
-<!-- 1 cümlelik açıklama + teknoloji -->
+### Catan-Inspired Board Game
+CENG201 group project (January 2025): a Catan-inspired board game built with C++ and SFML.
+- Developed the game logic, including building and resource trading
+- Applied object-oriented design principles in a multi-member team using Git and GitHub
+- **Tech:** C++, SFML
 - Role: Game Logic Developer · [Repo](https://github.com/Eugrass/OOP_GROUP18)
 
 ### Moria Dungeons
-<!-- 1 cümlelik açıklama + teknoloji -->
+Text-based dungeon adventure game written in C (December 2024).
+- Implemented interconnected rooms, an item system and creature combat mechanics
+- Organized the code into separate modules (player, room, item, creature, commands) built with a Makefile
+- **Tech:** C, Make
 - Role: Game Developer · [Repo](https://github.com/RasinTalhaYlmaz/MyDungeon)
-
 ## Tech Stack & Tools
 
 - **Languages:** Python, Java, C, C#, C++, Kotlin, SQL
-- **Frameworks & Libraries:** Scikit-Learn, NumPy, Pandas, Maven
+- **Frameworks & Libraries:** PyTorch, Scikit-Learn, NumPy, Pandas, Maven
 - **Databases:** PostgreSQL, PostGIS
-- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA, Visual Studio, Android Studio
+- **Tools:** Git, GitHub, Jupyter, VS Code, IntelliJ IDEA, Visual Studio, Android Studio
 
 ## Contact
 
