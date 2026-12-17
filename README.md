@@ -7,9 +7,10 @@ I'm a **Computer Engineering student** at Eskişehir Technical University (ESTÜ
 ## Featured Projects
 
 ### Disaster Coordination & Crisis Management System
-Disaster coordination system with spatial data analysis, a desktop interface for administrators and a mobile app for field teams.
-- Designed and built the database layer (PostgreSQL + PostGIS) and worked on the backend
-- **Tech:** PostgreSQL, PostGIS, C# (WinForms), Kotlin (Android)
+Disaster coordination system with spatial data analysis, a Java Spring Boot REST backend and a Kotlin Android app for operators, volunteers and disaster victims.
+- Designed and built the database layer (PostgreSQL + PostGIS) for spatial data and location-based queries
+- Developed parts of the Spring Boot backend (entity models, controllers and repositories) and the Android app's screens for operators, volunteers and victims
+- **Tech:** Java, Spring Boot, PostgreSQL, PostGIS, Kotlin (Android), Gradle
 - Role: Backend Developer · [Repo](https://github.com/rabia-usl/CrisisManagement)
 
 ### Adversarial Attacks on CNNs
@@ -45,10 +46,11 @@ Text-based dungeon adventure game written in C (December 2024).
 - Organized the code into separate modules (player, room, item, creature, commands) built with a Makefile
 - **Tech:** C, Make
 - Role: Game Developer · [Repo](https://github.com/RasinTalhaYlmaz/MyDungeon)
+
 ## Tech Stack & Tools
 
 - **Languages:** Python, Java, C, C#, C++, Kotlin, SQL
-- **Frameworks & Libraries:** PyTorch, Scikit-Learn, NumPy, Pandas, Maven
+- **Frameworks & Libraries:** PyTorch, Scikit-Learn, NumPy, Pandas, Spring Boot, Maven, Gradle
 - **Databases:** PostgreSQL, PostGIS
 - **Tools:** Git, GitHub, Jupyter, VS Code, IntelliJ IDEA, Visual Studio, Android Studio
 
